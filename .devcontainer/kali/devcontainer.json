@@ -2,7 +2,7 @@
   "name": "Kali Linux",
   "service": "qemu",
   "containerEnv": {
-    "BOOT": "kali"
+    "BOOT": "https://download.cutefish.org/iso/nightly/cutefish-1.0-nightly-20261128-1557-amd64.iso"
   },
   "forwardPorts": [8006],
   "portsAttributes": {
